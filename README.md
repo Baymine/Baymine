@@ -2,7 +2,7 @@
 
 ---
 
-I'm a **Postgraduate Student** at **Jilin University**, specializing in **Software Engineering**. My passion lies in continuously exploring and mastering various facets of computer science and technology.
+I was a **Postgraduate Student** at **Jilin University**, specializing in **Software Engineering**. My passion lies in continuously exploring and mastering various facets of computer science and technology.
 
 🔭 **Current Focus:**  
 I am delving into the source code of **Doris** to deepen my understanding of its architecture and functionalities.
