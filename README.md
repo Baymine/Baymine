@@ -14,20 +14,20 @@
 
 ---
 
-### 现在在做什么
+### What I'm doing
 
-数据平台方向。主线是 **Apache Doris**：执行、导入，以及一套 OLAP 引擎为什么能既快又好用。旁边把重复劳动收成能直接跑的工具，也在看 AI coding agent 和 harness 怎么把交付做快。
+Data platforms. The main line is **Apache Doris**: execution, data load, and why an OLAP engine can be both fast and pleasant to use. Alongside that I turn repeated work into tools I actually run, and I follow how AI coding agents and harnesses speed up delivery.
 
 <div align="center">
 
-| 🔭 主线 | 🧰 在写 | 🧠 在看 |
+| 🔭 Focus | 🧰 Building | 🧠 Reading |
 | :---: | :---: | :---: |
-| Apache Doris / OLAP | Java SQL 工具链 | AI Agents · Harness |
-| 分析型数据库架构 | Vue · Go 小服务 | xv6 · RPC · WebServer |
+| Apache Doris / OLAP | Java SQL tooling | AI Agents · Harness |
+| Analytics database internals | Vue · Go services | xv6 · RPC · WebServer |
 
 </div>
 
-### 技术栈
+### Stack
 
 <div align="center">
 
@@ -42,16 +42,16 @@
 
 </div>
 
-### 选出来的仓库
+### Selected repositories
 
-| | 项目 | 做什么 |
+| | Project | What it is |
 | :---: | --- | --- |
-| 01 | [**doris**](https://github.com/Baymine/doris) | 在读的 Apache Doris。统一分析型数据库，当前主线。 |
-| 02 | [**java_tools**](https://github.com/Baymine/java_tools) | 日常用的 SQL Terminal：命令历史、多行 SQL、pager、`less -S`。 |
-| 03 | [**my-tools**](https://github.com/Baymine/my-tools) | Vue 3 + Go 的任务小应用。 |
-| 04 | [**xv6-labs-2022**](https://github.com/Baymine/xv6-labs-2022) | MIT 6.S081 实验。 |
-| 05 | [**myWebServer**](https://github.com/Baymine/myWebServer) · [**RPC**](https://github.com/Baymine/RPC) | 自己写过的 C++ Web 服务器和 RPC。 |
-| 06 | [**Baymine.github.io**](https://github.com/Baymine/Baymine.github.io) | 个人站点。 |
+| 01 | [**doris**](https://github.com/Baymine/doris) | Apache Doris, the unified analytics database I am reading. Current main line. |
+| 02 | [**java_tools**](https://github.com/Baymine/java_tools) | SQL terminal for daily work: history, multi-line SQL, a pager, and `less -S`. |
+| 03 | [**my-tools**](https://github.com/Baymine/my-tools) | A small Vue 3 + Go task app. |
+| 04 | [**xv6-labs-2022**](https://github.com/Baymine/xv6-labs-2022) | MIT 6.S081 labs. |
+| 05 | [**myWebServer**](https://github.com/Baymine/myWebServer) · [**RPC**](https://github.com/Baymine/RPC) | A C++ web server and an RPC stack I wrote. |
+| 06 | [**Baymine.github.io**](https://github.com/Baymine/Baymine.github.io) | Personal site. |
 
 ### GitHub
 
